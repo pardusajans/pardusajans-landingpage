@@ -13,6 +13,7 @@ statik bir bilgilendirme sayfasıdır.
 - `stylef3ee.css` — sayfa stili (ortak)
 - `IMG_3139.gif` — arka plan görseli
 - `Pardus_280x90cm_PNG_Format.png` — Pardus Ajans logosu
+- `favicon.ico` — site ikonu
 - `vercel.json` — Vercel yapılandırması
 
 ## Vercel
