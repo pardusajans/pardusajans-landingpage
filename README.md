@@ -17,6 +17,11 @@ statik bir bilgilendirme sayfasıdır.
 
 ## Vercel
 
+- Proje: `pardusajans-landingpage` (GitHub: `pardusajans/pardusajans-landingpage` bağlı)
+- Prod: https://pardusajans-landingpage.vercel.app
+- Bağlı alan adları: `pardusajans.com`, `www.pardusajans.com`
+  (domain şu an DNS'te çözülmüyor; kayıt/DNS yönlendirmesi Vercel'e yapılmalı)
+
 Statik site olarak, build adımı gerektirmeden yayınlanır:
 
 ```bash
